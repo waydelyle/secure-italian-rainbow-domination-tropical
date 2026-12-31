@@ -1,7 +1,7 @@
 {
   "title": "Exact Tropical Matrix Formulas for Secure, 2-Rainbow, and Italian Domination on Generalized Petersen Graphs, Width-4 Grids and Cylinders, and C_7 [] C_n Tori",
   "upload_type": "dataset",
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "license": "MIT",
   "description": "Exact tropical (min-plus) transfer-matrix periodicity proofs, independently verified explicit witnesses, glued torus constructions, and standalone verification code for: (1) secure domination on Generalized Petersen graphs GP(n, 2) (all n >= 5, completing all six timed-out entries n = 60..85 of Burdett and Haythorpe 2020 Table 1) and GP(n, 3) (all n >= 7); (2) secure domination on width-4 grids P_4 [] P_n, cylinders P_4 [] C_n, and tori C_4 [] C_n; (3) complete exact 2-rainbow domination on C_7 [] C_n for all n >= 3 via A^144 = A^60 + 210 J (period 84, sharp supremum 3 above ceil(5n/2) attained infinitely often at 7 exact residues mod 84, exact families 28k, 28k+3, 28k+25 plus 39, 67 mod 84, and 28 independently verified glued tiles); and (4) exact Italian and 2-rainbow domination on rectangular grids P_m [] P_n for widths m = 4..8 (including 2-rainbow width 8 via v^73 = v^65 + 25). Also included are an independent confirmation of Google DeepMind's prior correction of gamma_s(P_3 [] P_n) (arXiv:2103.01406v2 Theorem 24) and an open-baseline exact computation of gamma_I(C_7 [] C_n) (priority held pending full-text inspection of Shaheen 2013).",
   "creators": [
